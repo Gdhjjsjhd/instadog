@@ -1,0 +1,44 @@
+.add-post-form {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 500px;
+    background-color: #fff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.add-post-form h3 {
+    margin-top: 0;
+    text-align: center;
+}
+
+.add-post-form input,
+.add-post-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+.add-post-form textarea {
+    resize: vertical;
+    min-height: 80px;
+}
+
+.add-post-form button {
+    width: 100%;
+    padding: 10px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.add-post-form button:hover {
+    background-color: #218838;
+}
